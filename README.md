@@ -10,6 +10,7 @@
 | [0048-rotate-image](https://github.com/vishalnagar26/leetcode.com/tree/master/0048-rotate-image) |
 | [0198-house-robber](https://github.com/vishalnagar26/leetcode.com/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0303-range-sum-query-immutable) |
+| [0403-frog-jump](https://github.com/vishalnagar26/leetcode.com/tree/master/0403-frog-jump) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vishalnagar26/leetcode.com/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/vishalnagar26/leetcode.com/tree/master/0835-image-overlap) |
@@ -75,6 +76,7 @@
 | [0062-unique-paths](https://github.com/vishalnagar26/leetcode.com/tree/master/0062-unique-paths) |
 | [0198-house-robber](https://github.com/vishalnagar26/leetcode.com/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/vishalnagar26/leetcode.com/tree/master/0392-is-subsequence) |
+| [0403-frog-jump](https://github.com/vishalnagar26/leetcode.com/tree/master/0403-frog-jump) |
 | [0678-valid-parenthesis-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vishalnagar26/leetcode.com/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/vishalnagar26/leetcode.com/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
