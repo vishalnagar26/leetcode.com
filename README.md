@@ -10,6 +10,7 @@
 | [0048-rotate-image](https://github.com/vishalnagar26/leetcode.com/tree/master/0048-rotate-image) |
 | [0198-house-robber](https://github.com/vishalnagar26/leetcode.com/tree/master/0198-house-robber) |
 | [0303-range-sum-query-immutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [0403-frog-jump](https://github.com/vishalnagar26/leetcode.com/tree/master/0403-frog-jump) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vishalnagar26/leetcode.com/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -169,6 +170,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/vishalnagar26/leetcode.com/tree/master/0004-median-of-two-sorted-arrays) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/vishalnagar26/leetcode.com/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [0932-beautiful-array](https://github.com/vishalnagar26/leetcode.com/tree/master/0932-beautiful-array) |
 | [1382-balance-a-binary-search-tree](https://github.com/vishalnagar26/leetcode.com/tree/master/1382-balance-a-binary-search-tree) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/vishalnagar26/leetcode.com/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
@@ -263,11 +265,13 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vishalnagar26/leetcode.com/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/vishalnagar26/leetcode.com/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Segment Tree
 |  |
 | ------- |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vishalnagar26/leetcode.com/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/vishalnagar26/leetcode.com/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Merge Sort
@@ -332,6 +336,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0303-range-sum-query-immutable) |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vishalnagar26/leetcode.com/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -357,4 +362,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vishalnagar26/leetcode.com/tree/master/1201-ugly-number-iii) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
