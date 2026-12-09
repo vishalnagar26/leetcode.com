@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/vishalnagar26/leetcode.com/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/vishalnagar26/leetcode.com/tree/master/0048-rotate-image) |
 | [0198-house-robber](https://github.com/vishalnagar26/leetcode.com/tree/master/0198-house-robber) |
+| [0283-move-zeroes](https://github.com/vishalnagar26/leetcode.com/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0303-range-sum-query-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/vishalnagar26/leetcode.com/tree/master/0307-range-sum-query-mutable) |
 | [0403-frog-jump](https://github.com/vishalnagar26/leetcode.com/tree/master/0403-frog-jump) |
@@ -182,6 +183,7 @@
 | ------- |
 | [0015-3sum](https://github.com/vishalnagar26/leetcode.com/tree/master/0015-3sum) |
 | [0234-palindrome-linked-list](https://github.com/vishalnagar26/leetcode.com/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/vishalnagar26/leetcode.com/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/vishalnagar26/leetcode.com/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/vishalnagar26/leetcode.com/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/0922-sort-array-by-parity-ii) |
