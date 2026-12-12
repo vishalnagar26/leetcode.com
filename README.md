@@ -23,6 +23,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/vishalnagar26/leetcode.com/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vishalnagar26/leetcode.com/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vishalnagar26/leetcode.com/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vishalnagar26/leetcode.com/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/vishalnagar26/leetcode.com/tree/master/2256-minimum-average-difference) |
@@ -165,6 +166,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/vishalnagar26/leetcode.com/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/vishalnagar26/leetcode.com/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/vishalnagar26/leetcode.com/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2409-count-days-spent-together](https://github.com/vishalnagar26/leetcode.com/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/vishalnagar26/leetcode.com/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/vishalnagar26/leetcode.com/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -358,6 +360,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vishalnagar26/leetcode.com/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -366,10 +369,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vishalnagar26/leetcode.com/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vishalnagar26/leetcode.com/tree/master/1201-ugly-number-iii) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
