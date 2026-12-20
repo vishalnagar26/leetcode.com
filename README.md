@@ -28,6 +28,7 @@
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vishalnagar26/leetcode.com/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/vishalnagar26/leetcode.com/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/vishalnagar26/leetcode.com/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vishalnagar26/leetcode.com/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -117,6 +118,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/vishalnagar26/leetcode.com/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vishalnagar26/leetcode.com/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vishalnagar26/leetcode.com/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/vishalnagar26/leetcode.com/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -405,4 +407,8 @@
 |  |
 | ------- |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/vishalnagar26/leetcode.com/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
