@@ -67,6 +67,7 @@
 | [0065-valid-number](https://github.com/vishalnagar26/leetcode.com/tree/master/0065-valid-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/vishalnagar26/leetcode.com/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/vishalnagar26/leetcode.com/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vishalnagar26/leetcode.com/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -112,6 +113,7 @@
 | [0032-longest-valid-parentheses](https://github.com/vishalnagar26/leetcode.com/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/vishalnagar26/leetcode.com/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/vishalnagar26/leetcode.com/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/vishalnagar26/leetcode.com/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vishalnagar26/leetcode.com/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -227,6 +229,7 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/vishalnagar26/leetcode.com/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/vishalnagar26/leetcode.com/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
