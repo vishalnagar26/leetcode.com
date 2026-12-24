@@ -175,6 +175,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/vishalnagar26/leetcode.com/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/vishalnagar26/leetcode.com/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/vishalnagar26/leetcode.com/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/vishalnagar26/leetcode.com/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vishalnagar26/leetcode.com/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -421,4 +422,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/vishalnagar26/leetcode.com/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vishalnagar26/leetcode.com/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
