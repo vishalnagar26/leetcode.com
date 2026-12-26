@@ -44,6 +44,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vishalnagar26/leetcode.com/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vishalnagar26/leetcode.com/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vishalnagar26/leetcode.com/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/vishalnagar26/leetcode.com/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vishalnagar26/leetcode.com/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vishalnagar26/leetcode.com/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -61,6 +62,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/vishalnagar26/leetcode.com/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishalnagar26/leetcode.com/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vishalnagar26/leetcode.com/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/vishalnagar26/leetcode.com/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -232,6 +234,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishalnagar26/leetcode.com/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vishalnagar26/leetcode.com/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vishalnagar26/leetcode.com/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/vishalnagar26/leetcode.com/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Recursion
 |  |
@@ -301,6 +304,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/vishalnagar26/leetcode.com/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/vishalnagar26/leetcode.com/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/vishalnagar26/leetcode.com/tree/master/3842-toggle-light-bulbs) |
 ## Binary Indexed Tree
 |  |
 | ------- |
