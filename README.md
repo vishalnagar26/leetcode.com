@@ -48,6 +48,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/vishalnagar26/leetcode.com/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vishalnagar26/leetcode.com/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vishalnagar26/leetcode.com/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vishalnagar26/leetcode.com/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/vishalnagar26/leetcode.com/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Hash Table
 |  |
@@ -278,6 +279,7 @@
 | [2256-minimum-average-difference](https://github.com/vishalnagar26/leetcode.com/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vishalnagar26/leetcode.com/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vishalnagar26/leetcode.com/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vishalnagar26/leetcode.com/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/vishalnagar26/leetcode.com/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Binary Search
 |  |
