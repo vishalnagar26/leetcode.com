@@ -26,6 +26,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/vishalnagar26/leetcode.com/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/vishalnagar26/leetcode.com/tree/master/2104-sum-of-subarray-ranges) |
@@ -57,6 +58,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0387-first-unique-character-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/vishalnagar26/leetcode.com/tree/master/1202-smallest-string-with-swaps) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/vishalnagar26/leetcode.com/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vishalnagar26/leetcode.com/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vishalnagar26/leetcode.com/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -83,6 +85,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/vishalnagar26/leetcode.com/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/vishalnagar26/leetcode.com/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vishalnagar26/leetcode.com/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vishalnagar26/leetcode.com/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vishalnagar26/leetcode.com/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -356,6 +359,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vishalnagar26/leetcode.com/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vishalnagar26/leetcode.com/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vishalnagar26/leetcode.com/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search Tree
 |  |
